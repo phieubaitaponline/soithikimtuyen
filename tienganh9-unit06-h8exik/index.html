@@ -530,7 +530,21 @@ header.topbar{background:rgba(255,255,255,.66); border-bottom:2px solid rgba(214
 .gui-tt{margin:16px auto 0;max-width:640px;padding:10px 16px;border-radius:12px;font-weight:700;text-align:center;line-height:1.45;background:#FFF6E0;color:#7A5200;border:1px solid #F3DFA8}
 .gui-tt:empty{display:none}
 .gui-tt.xong{background:#E6F6EA;color:#1E6B34;border-color:#BFE3C8}
-</style></head>
+</style><style id="tk-hep">
+/* 15/12/2026: bảng tích (tick-grid) vừa màn hình hẹp – tiêu đề cột xuống dòng, bảng cuộn ngang nếu vẫn rộng */
+table.tf.tk{display:block; max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch;}
+table.tf.tk>tbody{display:table; width:100%; border-collapse:separate; border-spacing:0 10px;}
+table.tf.tk th{white-space:normal; overflow-wrap:break-word; word-break:normal; font-size:clamp(1rem,3.4vw,1.6rem); line-height:1.15; vertical-align:bottom; padding:0 6px;}
+@media (max-width:600px){
+  table.tf.tk>tbody{border-spacing:0 6px;}
+  table.tf.tk{font-size:1rem;}
+  table.tf.tk th{padding:0 3px;}
+  table.tf.tk td:first-child{padding:8px 6px 8px 10px; min-width:5em; overflow-wrap:normal; word-break:normal;}
+  table.tf.tk td.c{min-width:0; padding:6px 3px;}
+  table.tf.tk .tfb{width:38px; height:38px; font-size:1.2rem;}
+}
+</style>
+</head>
 <body class="part-nhan-biet">
 <header class="topbar">
   <div class="teacher"><img src="avatar.jpg" alt="Ảnh giáo viên"><div class="tinfo"><b>TRƯỜNG TH&amp;THCS <span style="white-space:nowrap">PÚNG BÁNH</span></b><span aria-label="Họ và tên"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#1565C0;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>SÒI THỊ KIM TUYẾN</span><br><span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#1565C0;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.2V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.8"/></svg>Giáo viên Tiếng Anh</span><br><span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#1565C0;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>Khối 9</span><br><span style="white-space:nowrap;font-size:.86em;letter-spacing:-.15px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#1565C0;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><a href="mailto:soikimtuyen@gmail.com">soikimtuyen@gmail.com</a></span><br><span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#1565C0;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><path d="M5 3.5h3.5l2 5-2.4 1.6a11 11 0 005.8 5.8l1.6-2.4 5 2V19a2 2 0 01-2 2A17 17 0 013 5.5a2 2 0 012-2z"/></svg><a href="tel:0962369111">0962 369 111</a></span></div></div>
